@@ -1,0 +1,597 @@
+frames 170
+key -5
+frames 96
+key -5
+frames 60
+key 51
+key 51
+key 55
+key 57
+key 42
+frames 5
+tap 160 122
+frames 40
+tap 160 183
+frames 40
+tap 615 155
+frames 40
+tap 360 135
+frames 40
+tap 580 230
+frames 40
+tap 700 150
+frames 30
+tap 700 150
+frames 30
+shot select
+tap 400 200
+frames 150
+key -5
+frames 50
+key -5
+frames 50
+key -5
+frames 50
+key -5
+frames 50
+shot grid
+dt 40
+frames 150
+press 57 166
+frames 7
+release 200 100
+frames 12
+hold -1 3
+frames 24
+hold -1 3
+frames 10
+hold -3 23
+frames 2
+key 48
+frames 6
+press 653 320
+frames 28
+release 200 100
+frames 17
+press 557 346
+frames 21
+release 200 100
+frames 9
+hold -2 18
+frames 1
+hold -4 16
+frames 14
+hold 42 38
+frames 6
+key 48
+frames 8
+hold -3 14
+frames 6
+hold -4 20
+frames 22
+key 48
+frames 15
+hold -1 3
+frames 24
+key 48
+frames 12
+hold -1 3
+frames 12
+hold -4 9
+frames 13
+key -5
+frames 15
+key -5
+frames 8
+key 48
+frames 16
+key 48
+frames 12
+key -5
+frames 15
+hold 42 34
+frames 12
+key 48
+frames 18
+key -5
+frames 16
+key -5
+frames 11
+hold -1 3
+frames 6
+hold 42 22
+frames 16
+hold -4 13
+frames 24
+hold -4 25
+frames 20
+shot race0
+hold 42 26
+frames 24
+hold -3 27
+frames 4
+hold -3 12
+frames 19
+hold -3 28
+frames 17
+hold -4 11
+frames 7
+press 61 336
+frames 27
+release 200 100
+frames 2
+hold -4 9
+frames 8
+key -5
+frames 3
+hold -3 4
+frames 2
+key -5
+frames 1
+hold -3 9
+frames 24
+hold -3 16
+frames 19
+hold -3 8
+frames 2
+hold -3 13
+frames 11
+key 48
+frames 10
+hold -3 12
+frames 13
+hold 42 14
+frames 16
+press 95 458
+frames 26
+release 200 100
+frames 11
+hold -1 3
+frames 1
+hold -3 20
+frames 19
+hold -1 3
+frames 16
+key 48
+frames 5
+hold 42 26
+frames 9
+hold -4 24
+frames 1
+key -5
+frames 5
+key -5
+frames 9
+hold -3 9
+frames 4
+key 48
+frames 8
+key 48
+frames 23
+press 252 238
+frames 27
+release 200 100
+frames 15
+hold -3 22
+frames 8
+key -5
+frames 20
+key -5
+frames 9
+key -5
+frames 9
+key 48
+frames 1
+hold -4 17
+frames 6
+hold -3 11
+frames 4
+hold -3 28
+frames 8
+hold -3 20
+frames 22
+key 48
+frames 10
+key 48
+frames 13
+hold -3 27
+frames 14
+hold -3 22
+frames 19
+hold -4 20
+frames 19
+hold -3 25
+frames 16
+hold -3 23
+frames 12
+hold -4 13
+frames 1
+hold 42 31
+frames 4
+hold -3 28
+frames 22
+hold -1 3
+frames 15
+hold -4 18
+frames 7
+hold 42 9
+frames 1
+hold -4 13
+frames 24
+hold -4 10
+frames 4
+key 48
+frames 13
+key -5
+frames 5
+hold -1 3
+frames 13
+hold 42 21
+frames 4
+hold -4 24
+frames 13
+press 107 132
+frames 24
+release 200 100
+frames 22
+key 48
+frames 2
+key -5
+frames 16
+hold -4 8
+frames 12
+hold -4 27
+frames 24
+hold -1 3
+frames 16
+shot race1
+hold -1 3
+frames 10
+hold -3 19
+frames 20
+hold -4 26
+frames 22
+key -5
+frames 3
+key 48
+frames 19
+hold -4 9
+frames 18
+hold -4 6
+frames 3
+hold -2 15
+frames 21
+hold -4 16
+frames 8
+key -5
+frames 22
+hold -3 20
+frames 10
+hold -4 7
+frames 11
+key 48
+frames 23
+key 48
+frames 6
+hold 42 34
+frames 23
+hold -4 29
+frames 19
+key -5
+frames 15
+hold -3 29
+frames 20
+hold -3 16
+frames 17
+hold -4 16
+frames 9
+key -5
+frames 14
+key -5
+frames 16
+hold -4 26
+frames 24
+hold -2 6
+frames 24
+hold -3 16
+frames 22
+hold -3 14
+frames 15
+key 48
+frames 15
+key -5
+frames 4
+hold -3 27
+frames 19
+key -5
+frames 7
+hold 42 11
+frames 13
+hold -1 3
+frames 7
+hold -3 19
+frames 20
+hold -4 19
+frames 9
+key 48
+frames 6
+key 48
+frames 7
+press 74 298
+frames 5
+release 200 100
+frames 16
+key 48
+frames 22
+key -5
+frames 19
+key 48
+frames 22
+hold -2 12
+frames 9
+hold 42 34
+frames 1
+press 628 296
+frames 10
+release 200 100
+frames 13
+hold -3 5
+frames 6
+key 48
+frames 15
+key -5
+frames 5
+hold -4 4
+frames 12
+hold -4 22
+frames 15
+hold -4 19
+frames 21
+hold -4 6
+frames 9
+hold -1 3
+frames 10
+hold -4 24
+frames 21
+hold -3 20
+frames 21
+hold -3 29
+frames 17
+key -5
+frames 10
+hold -4 21
+frames 8
+key 48
+frames 2
+press 114 464
+frames 17
+release 200 100
+frames 12
+hold -4 6
+frames 11
+key 48
+frames 6
+key 48
+frames 10
+key 48
+frames 5
+hold -2 12
+frames 21
+hold -4 14
+frames 6
+hold -3 19
+frames 7
+shot race2
+hold -1 3
+frames 12
+hold -3 29
+frames 5
+hold -4 16
+frames 24
+hold -4 27
+frames 13
+hold -1 3
+frames 23
+press 298 392
+frames 24
+release 200 100
+frames 21
+key -5
+frames 12
+hold -4 9
+frames 9
+press 362 344
+frames 20
+release 200 100
+frames 3
+hold 42 16
+frames 11
+press 130 134
+frames 8
+release 200 100
+frames 12
+hold -3 27
+frames 21
+hold -4 11
+frames 20
+hold -4 19
+frames 21
+hold -2 10
+frames 11
+hold -4 7
+frames 5
+hold -1 3
+frames 11
+hold -4 15
+frames 9
+hold -3 11
+frames 23
+hold -3 14
+frames 12
+key -5
+frames 20
+hold -3 9
+frames 3
+hold -4 8
+frames 11
+key 48
+frames 4
+hold -4 11
+frames 2
+hold -4 19
+frames 20
+hold 42 39
+frames 20
+key 48
+frames 19
+key 48
+frames 22
+press 410 474
+frames 19
+release 200 100
+frames 6
+hold -4 5
+frames 4
+key 48
+frames 19
+hold -3 6
+frames 13
+hold -3 12
+frames 4
+key -5
+frames 8
+hold -3 17
+frames 22
+press 344 452
+frames 19
+release 200 100
+frames 2
+hold 42 35
+frames 8
+hold -3 21
+frames 1
+hold -3 5
+frames 7
+key 48
+frames 1
+hold -1 3
+frames 17
+hold -3 8
+frames 12
+key 48
+frames 5
+key 48
+frames 8
+hold -3 29
+frames 2
+key -5
+frames 21
+hold -4 26
+frames 17
+key 48
+frames 22
+hold -3 8
+frames 21
+press 177 312
+frames 11
+release 200 100
+frames 10
+hold -3 17
+frames 5
+hold -4 29
+frames 4
+key 48
+frames 16
+hold -4 12
+frames 8
+hold -3 26
+frames 18
+key -5
+frames 1
+key -5
+frames 7
+hold -4 22
+frames 2
+key -5
+frames 21
+hold -4 26
+frames 24
+key 48
+frames 2
+key -5
+frames 8
+hold -1 3
+frames 20
+hold -3 7
+frames 5
+shot race3
+key -5
+frames 18
+hold -2 17
+frames 3
+press 475 442
+frames 14
+release 200 100
+frames 7
+hold -4 26
+frames 9
+hold -1 3
+frames 17
+key 48
+frames 14
+hold 42 7
+frames 15
+hold -3 24
+frames 23
+key -5
+frames 1
+hold -4 12
+frames 18
+key -5
+frames 19
+key 48
+frames 7
+hold -3 26
+frames 6
+hold -1 3
+frames 15
+hold 42 27
+frames 13
+key 48
+frames 9
+key -5
+frames 19
+key 48
+frames 7
+hold -1 3
+frames 19
+hold -3 9
+frames 12
+key -5
+frames 16
+hold -3 25
+frames 10
+hold 42 39
+frames 10
+hold -3 10
+frames 11
+hold -4 29
+frames 24
+key -5
+frames 15
+hold -4 26
+frames 1
+hold -3 10
+frames 5
+hold -4 27
+frames 3
+key -5
+frames 15
+hold -2 15
+frames 3
+key 48
+frames 8
+hold -4 11
+frames 7
+key -5
+frames 11

@@ -1,0 +1,12 @@
+[package]
+name = "ssasr-j2me-android"
+version = "1.0.0"
+edition = "2021"
+description = "Play the J2ME port of SSASR, now better then ever on your phone"
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+ssasr-j2me = { path = ".." }
+jni = { version = "0.21", default-features = false }

@@ -1,0 +1,1760 @@
+frames 170
+hold -5 1
+frames 96
+hold -5 1
+frames 60
+hold 51 1
+frames 1
+hold 51 1
+frames 1
+hold 55 1
+frames 1
+hold 57 1
+frames 1
+hold 42 1
+frames 1
+frames 5
+tap 160 122
+frames 40
+tap 160 183
+frames 40
+tap 373 138
+frames 43
+tap 228 134
+frames 44
+tap 359 242
+frames 54
+tap 97 242
+frames 47
+tap 97 134
+frames 51
+tap 228 242
+frames 15
+tap 228 134
+frames 16
+tap 359 242
+frames 37
+tap 359 134
+frames 50
+tap 359 134
+frames 27
+tap 400 220
+frames 45
+hold -5 1
+frames 42
+hold -5 1
+frames 50
+hold -5 1
+frames 29
+tap 745 55
+frames 25
+hold -7 1
+frames 18
+tap 745 55
+frames 33
+tap 400 438
+frames 50
+hold -7 1
+frames 29
+hold -7 1
+frames 55
+dt 40
+hold -5 2
+frames 9
+hold -1 3
+frames 10
+hold -5 2
+frames 1
+frames 18
+hold -4 13
+frames 13
+hold -5 2
+frames 4
+hold -1 3
+frames 18
+hold -5 2
+frames 7
+hold 48 2
+frames 12
+hold -1 3
+frames 8
+hold -4 15
+frames 6
+hold -4 12
+frames 5
+hold -1 3
+frames 16
+frames 8
+hold -4 5
+frames 18
+frames 10
+hold 48 2
+frames 9
+frames 4
+hold -3 8
+frames 8
+hold -5 2
+frames 11
+hold -1 3
+frames 14
+hold -1 3
+frames 2
+hold -1 3
+frames 16
+hold -1 3
+frames 14
+hold -4 8
+frames 6
+hold -4 14
+frames 7
+hold -1 3
+frames 5
+hold 48 2
+frames 9
+hold -3 4
+frames 14
+hold 42 5
+frames 17
+hold -1 3
+frames 3
+hold -5 2
+frames 13
+hold -3 12
+frames 3
+hold 48 2
+frames 9
+hold 48 2
+frames 16
+hold -4 5
+frames 16
+hold -4 12
+frames 14
+hold -3 4
+frames 12
+hold 48 2
+frames 7
+frames 15
+hold 48 2
+frames 11
+hold 48 2
+frames 14
+hold -3 7
+frames 6
+frames 9
+hold -5 2
+frames 10
+hold -1 3
+frames 15
+hold 48 2
+frames 11
+frames 1
+hold -4 13
+frames 16
+hold 42 3
+frames 6
+frames 1
+hold -4 10
+frames 7
+hold -3 9
+frames 18
+frames 11
+hold -3 8
+frames 5
+hold -5 2
+frames 5
+hold -4 7
+frames 18
+hold -3 9
+frames 12
+hold -5 2
+frames 13
+hold -3 15
+frames 10
+frames 16
+hold -3 5
+frames 8
+hold 48 2
+frames 18
+frames 3
+hold -4 9
+frames 14
+hold -3 8
+frames 6
+frames 6
+hold 48 2
+frames 14
+hold -3 8
+frames 2
+frames 1
+hold -3 5
+frames 18
+hold -5 2
+frames 2
+hold -4 14
+frames 16
+hold -3 12
+frames 8
+hold -3 9
+frames 3
+hold -4 5
+frames 8
+hold 48 2
+frames 16
+hold -4 5
+frames 2
+frames 8
+hold -4 12
+frames 9
+hold -3 12
+frames 9
+hold -3 5
+frames 16
+hold -3 15
+frames 10
+frames 10
+hold 48 2
+frames 10
+frames 11
+hold -1 3
+frames 16
+hold -3 9
+frames 3
+frames 15
+hold -5 2
+frames 6
+frames 12
+hold -4 15
+frames 17
+hold -4 2
+frames 6
+hold -5 2
+frames 4
+hold 42 7
+frames 4
+frames 5
+hold 48 2
+frames 18
+frames 13
+hold 42 10
+frames 4
+frames 8
+hold -4 15
+frames 7
+hold -4 2
+frames 6
+frames 2
+frames 16
+hold -4 12
+frames 16
+hold 48 2
+frames 1
+hold -5 2
+frames 8
+hold -3 13
+frames 18
+hold 48 2
+frames 2
+frames 12
+hold 48 2
+frames 1
+hold -3 5
+frames 12
+frames 15
+frames 4
+hold 48 2
+frames 4
+frames 16
+hold -1 3
+frames 12
+frames 5
+hold -4 5
+frames 18
+hold -1 3
+frames 15
+hold -1 3
+frames 10
+frames 7
+hold 48 2
+frames 11
+hold -3 15
+frames 12
+frames 7
+hold -1 3
+frames 13
+hold -1 3
+frames 10
+hold -3 8
+frames 7
+hold -1 3
+frames 7
+frames 16
+frames 6
+frames 14
+frames 17
+hold 48 2
+frames 13
+hold 42 5
+frames 8
+frames 17
+frames 16
+hold -4 15
+frames 13
+hold -4 3
+frames 18
+hold -4 14
+frames 6
+frames 2
+hold -3 14
+frames 18
+frames 3
+hold -1 3
+frames 12
+hold -3 10
+frames 8
+hold 48 2
+frames 7
+hold -3 10
+frames 13
+frames 11
+hold -5 2
+frames 11
+hold -1 3
+frames 4
+hold -1 3
+frames 18
+hold -5 2
+frames 13
+hold -3 15
+frames 4
+hold -5 2
+frames 5
+hold -3 6
+frames 3
+hold 48 2
+frames 16
+hold -3 9
+frames 18
+hold -5 2
+frames 4
+hold -4 2
+frames 18
+hold -3 14
+frames 7
+hold -3 12
+frames 18
+hold -3 7
+frames 1
+frames 7
+hold 48 2
+frames 6
+hold -3 7
+frames 8
+hold -4 6
+frames 1
+hold 48 2
+frames 3
+hold 48 2
+frames 3
+hold -4 8
+frames 5
+hold -3 12
+frames 16
+hold -4 15
+frames 4
+hold -3 13
+frames 17
+hold -5 2
+frames 16
+hold -5 2
+frames 13
+hold -3 10
+frames 13
+frames 15
+frames 16
+frames 15
+hold -3 8
+frames 2
+frames 16
+frames 15
+hold -4 8
+frames 11
+frames 14
+hold -3 11
+frames 13
+hold -4 11
+frames 9
+frames 5
+frames 10
+frames 11
+frames 10
+hold -5 2
+frames 2
+hold -3 7
+frames 2
+hold 48 2
+frames 2
+frames 14
+hold -5 2
+frames 14
+hold -4 14
+frames 12
+hold -4 7
+frames 1
+hold -3 11
+frames 16
+hold -4 14
+frames 13
+hold -4 7
+frames 17
+frames 7
+hold -4 9
+frames 2
+frames 9
+hold 48 2
+frames 1
+frames 6
+hold -5 2
+frames 18
+hold -4 2
+frames 18
+hold -3 7
+frames 10
+frames 5
+frames 11
+hold 48 2
+frames 11
+hold -5 2
+frames 5
+frames 1
+hold 48 2
+frames 3
+hold -5 2
+frames 11
+hold -3 7
+frames 15
+hold -5 2
+frames 18
+frames 15
+hold -3 13
+frames 18
+hold -4 4
+frames 13
+hold -4 3
+frames 18
+hold 42 4
+frames 17
+hold -4 12
+frames 9
+hold -3 6
+frames 6
+hold -3 15
+frames 1
+hold 48 2
+frames 4
+hold -5 2
+frames 4
+hold -5 2
+frames 1
+hold 42 8
+frames 6
+hold -3 4
+frames 5
+hold -3 3
+frames 17
+hold -5 2
+frames 16
+frames 2
+hold -1 3
+frames 13
+hold -3 11
+frames 13
+hold -4 13
+frames 16
+hold -3 6
+frames 2
+hold -4 4
+frames 7
+hold -4 5
+frames 5
+hold -5 2
+frames 12
+hold -3 7
+frames 17
+frames 2
+hold -4 6
+frames 1
+hold -4 3
+frames 10
+hold 48 2
+frames 3
+hold -4 3
+frames 16
+hold 48 2
+frames 2
+hold -4 6
+frames 13
+hold -4 12
+frames 16
+frames 18
+frames 17
+hold 48 2
+frames 11
+hold -4 5
+frames 14
+hold -1 3
+frames 13
+hold -4 9
+frames 1
+hold 48 2
+frames 10
+hold -6 1
+frames 18
+dt 83
+hold -7 1
+frames 16
+dt 40
+hold -3 11
+frames 12
+frames 4
+hold -4 12
+frames 1
+hold 48 2
+frames 16
+frames 7
+hold -4 9
+frames 8
+hold -3 8
+frames 13
+hold -3 2
+frames 6
+hold 48 2
+frames 13
+hold -4 12
+frames 3
+frames 9
+frames 11
+hold -3 6
+frames 17
+frames 6
+hold 48 2
+frames 4
+hold -4 9
+frames 7
+hold -4 11
+frames 9
+hold -3 12
+frames 10
+hold -3 4
+frames 6
+hold -4 15
+frames 7
+hold -1 3
+frames 8
+frames 1
+hold -3 12
+frames 18
+frames 12
+hold 48 2
+frames 11
+hold -5 2
+frames 11
+hold 48 2
+frames 5
+hold 48 2
+frames 14
+hold -4 3
+frames 7
+frames 3
+frames 5
+frames 1
+frames 10
+frames 1
+hold 48 2
+frames 11
+hold -4 14
+frames 13
+hold -1 3
+frames 4
+hold -3 14
+frames 12
+hold -4 2
+frames 12
+hold -3 12
+frames 7
+hold -1 3
+frames 12
+hold -3 2
+frames 7
+frames 5
+frames 15
+hold -4 13
+frames 16
+hold -1 3
+frames 10
+hold -1 3
+frames 16
+hold 48 2
+frames 14
+hold 48 2
+frames 6
+hold -5 2
+frames 18
+dt 83
+tap 99 115
+frames 29
+tap 99 115
+frames 18
+tap 400 282
+frames 33
+tap 400 240
+frames 53
+tap 400 415
+frames 48
+dt 40
+hold -4 9
+frames 7
+hold -1 3
+frames 4
+hold -5 2
+frames 1
+hold -5 2
+frames 10
+hold -1 3
+frames 7
+frames 10
+frames 12
+frames 16
+hold -4 4
+frames 1
+frames 4
+frames 1
+hold -1 3
+frames 13
+hold -1 3
+frames 13
+hold -3 13
+frames 13
+frames 6
+frames 3
+hold -3 7
+frames 8
+hold -4 13
+frames 1
+hold -3 15
+frames 2
+frames 12
+hold -1 3
+frames 5
+hold 42 11
+frames 12
+hold -4 12
+frames 1
+hold 48 2
+frames 16
+frames 13
+hold -4 7
+frames 4
+hold -4 3
+frames 2
+frames 18
+hold -3 3
+frames 6
+frames 5
+hold -4 5
+frames 2
+frames 11
+hold -5 2
+frames 16
+hold -5 2
+frames 14
+hold -5 2
+frames 14
+hold -4 8
+frames 8
+hold -1 3
+frames 5
+frames 8
+hold -4 2
+frames 14
+hold -1 3
+frames 7
+frames 6
+hold -3 11
+frames 12
+hold 48 2
+frames 7
+hold -4 8
+frames 18
+hold 48 2
+frames 1
+hold -4 11
+frames 16
+hold -5 2
+frames 15
+frames 5
+frames 18
+hold 48 2
+frames 10
+hold -3 8
+frames 3
+hold -4 10
+frames 4
+hold -1 3
+frames 11
+hold -4 2
+frames 4
+frames 16
+frames 12
+hold -3 9
+frames 18
+hold -4 10
+frames 7
+hold 42 7
+frames 18
+hold -4 13
+frames 18
+hold -5 2
+frames 2
+hold -3 10
+frames 13
+hold 48 2
+frames 1
+hold 48 2
+frames 10
+hold -3 11
+frames 17
+hold -4 4
+frames 14
+hold -1 3
+frames 5
+frames 15
+hold -3 2
+frames 17
+hold -3 8
+frames 2
+frames 7
+frames 7
+hold -3 8
+frames 8
+hold -5 2
+frames 16
+hold -5 2
+frames 10
+frames 3
+hold -1 3
+frames 16
+frames 18
+hold -4 10
+frames 15
+frames 14
+hold -4 13
+frames 2
+frames 17
+hold -5 2
+frames 2
+hold 48 2
+frames 15
+hold -5 2
+frames 18
+hold -5 2
+frames 17
+frames 5
+frames 1
+hold -4 2
+frames 1
+hold 48 2
+frames 6
+hold -3 5
+frames 15
+hold -1 3
+frames 10
+hold -3 15
+frames 17
+hold -4 3
+frames 8
+frames 12
+hold -4 13
+frames 6
+hold -3 8
+frames 6
+frames 10
+hold 48 2
+frames 18
+hold 48 2
+frames 5
+hold -3 11
+frames 6
+frames 16
+hold -5 2
+frames 3
+frames 5
+hold 48 2
+frames 14
+hold 48 2
+frames 12
+hold -1 3
+frames 10
+frames 15
+frames 17
+hold 42 4
+frames 12
+hold 48 2
+frames 3
+hold 48 2
+frames 6
+hold -3 13
+frames 8
+frames 7
+hold -1 3
+frames 8
+hold -5 2
+frames 1
+hold -1 3
+frames 10
+hold -3 12
+frames 9
+hold -4 13
+frames 10
+frames 7
+hold -1 3
+frames 11
+frames 9
+hold -4 11
+frames 3
+hold -4 8
+frames 17
+hold -3 4
+frames 12
+hold -3 6
+frames 11
+frames 16
+hold -3 6
+frames 16
+frames 4
+hold -4 15
+frames 15
+hold -3 5
+frames 10
+hold -1 3
+frames 8
+hold -4 14
+frames 5
+hold 48 2
+frames 8
+hold -4 8
+frames 12
+hold -5 2
+frames 13
+hold -3 15
+frames 9
+hold 48 2
+frames 6
+frames 9
+frames 10
+frames 4
+hold 48 2
+frames 5
+frames 8
+frames 15
+frames 7
+hold -3 12
+frames 4
+frames 12
+hold -3 15
+frames 10
+hold -5 2
+frames 1
+hold -5 2
+frames 17
+hold -3 9
+frames 2
+hold -5 2
+frames 18
+hold 48 2
+frames 8
+hold 42 12
+frames 1
+hold -5 2
+frames 13
+hold -5 2
+frames 1
+hold -3 4
+frames 18
+frames 10
+frames 17
+frames 16
+hold -4 8
+frames 11
+hold -4 11
+frames 12
+hold -4 9
+frames 5
+frames 2
+hold -3 5
+frames 10
+frames 2
+hold -3 3
+frames 13
+hold -4 6
+frames 5
+hold -4 15
+frames 3
+hold -5 2
+frames 15
+frames 1
+hold -5 2
+frames 10
+frames 18
+hold -4 8
+frames 15
+hold -4 11
+frames 18
+hold -3 6
+frames 3
+hold 48 2
+frames 5
+hold -3 12
+frames 12
+hold -5 2
+frames 9
+hold -3 2
+frames 4
+hold 48 2
+frames 4
+frames 5
+hold 42 8
+frames 9
+hold 48 2
+frames 11
+hold -5 2
+frames 5
+frames 14
+hold -3 9
+frames 8
+hold -4 12
+frames 3
+hold -3 15
+frames 11
+hold -4 4
+frames 8
+hold 48 2
+frames 12
+frames 10
+hold -4 8
+frames 9
+frames 13
+hold -3 8
+frames 15
+hold -3 9
+frames 2
+frames 18
+hold 48 2
+frames 6
+hold -4 13
+frames 18
+hold -1 3
+frames 11
+hold -4 11
+frames 14
+frames 11
+hold 42 5
+frames 18
+hold -5 2
+frames 16
+frames 13
+hold -4 14
+frames 4
+frames 6
+hold -4 6
+frames 7
+hold -3 11
+frames 13
+hold -3 15
+frames 18
+frames 8
+hold -1 3
+frames 16
+frames 14
+hold -3 10
+frames 12
+hold -5 2
+frames 10
+dt 83
+tap 728 411
+frames 24
+tap 728 411
+frames 21
+tap 400 343
+frames 32
+tap 400 240
+frames 51
+tap 173 242
+frames 40
+tap 228 134
+frames 32
+tap 97 242
+frames 42
+tap 97 242
+frames 27
+tap 100 150
+frames 56
+tap 700 370
+frames 14
+tap 400 220
+frames 21
+tap 400 240
+frames 30
+hold -5 1
+frames 54
+hold -5 1
+frames 30
+tap 745 55
+frames 37
+hold -7 1
+frames 13
+tap 745 55
+frames 32
+hold -7 1
+frames 26
+dt 40
+hold -3 11
+frames 6
+hold -3 13
+frames 5
+hold -3 7
+frames 2
+hold -3 13
+frames 17
+hold -4 8
+frames 5
+hold -5 2
+frames 8
+hold -4 10
+frames 9
+hold -4 15
+frames 13
+frames 5
+hold -5 2
+frames 3
+hold -4 5
+frames 1
+hold -3 2
+frames 7
+hold 48 2
+frames 10
+hold -1 3
+frames 13
+hold -3 2
+frames 1
+hold -5 2
+frames 12
+hold 48 2
+frames 5
+hold -3 10
+frames 8
+hold -1 3
+frames 16
+hold -3 11
+frames 2
+hold -4 2
+frames 14
+frames 17
+hold -4 10
+frames 14
+hold 48 2
+frames 15
+hold -5 2
+frames 17
+hold -4 12
+frames 10
+hold -5 2
+frames 4
+frames 1
+frames 10
+hold -3 14
+frames 16
+hold -3 2
+frames 10
+hold -5 2
+frames 10
+hold 48 2
+frames 8
+hold -5 2
+frames 13
+hold -5 2
+frames 14
+frames 8
+hold 48 2
+frames 13
+hold -4 6
+frames 6
+hold -4 2
+frames 2
+hold -1 3
+frames 5
+frames 4
+hold 48 2
+frames 4
+hold -1 3
+frames 11
+frames 6
+hold -1 3
+frames 1
+hold 42 11
+frames 18
+frames 8
+hold 42 8
+frames 4
+hold -4 11
+frames 17
+hold -5 2
+frames 15
+hold -1 3
+frames 7
+hold -4 10
+frames 17
+frames 7
+hold 48 2
+frames 7
+hold 42 6
+frames 4
+hold 48 2
+frames 15
+hold -4 11
+frames 18
+hold -3 9
+frames 6
+hold -4 9
+frames 7
+hold 48 2
+frames 16
+hold -4 11
+frames 18
+hold -1 3
+frames 11
+hold -3 12
+frames 15
+hold -5 2
+frames 16
+hold -1 3
+frames 6
+hold 48 2
+frames 5
+frames 13
+hold -3 9
+frames 11
+frames 10
+frames 18
+hold -5 2
+frames 1
+dt 83
+tap 728 411
+frames 18
+tap 400 221
+frames 23
+tap 745 55
+frames 34
+hold -7 1
+frames 61
+dt 40
+hold -4 14
+frames 5
+hold -4 3
+frames 13
+frames 4
+hold -3 4
+frames 9
+hold -5 2
+frames 9
+hold -3 14
+frames 17
+frames 17
+hold -3 6
+frames 9
+hold -4 13
+frames 7
+hold -5 2
+frames 12
+hold -3 15
+frames 3
+hold 48 2
+frames 9
+frames 10
+hold 48 2
+frames 18
+hold 48 2
+frames 17
+frames 10
+hold 48 2
+frames 7
+hold -1 3
+frames 6
+hold -4 4
+frames 11
+hold -3 8
+frames 17
+hold 48 2
+frames 5
+hold -1 3
+frames 7
+frames 2
+hold -5 2
+frames 2
+hold -3 15
+frames 9
+hold -1 3
+frames 7
+hold 48 2
+frames 15
+hold -4 4
+frames 8
+hold -5 2
+frames 1
+hold -5 2
+frames 6
+frames 11
+frames 17
+hold -1 3
+frames 9
+frames 12
+hold -4 4
+frames 10
+frames 11
+hold -1 3
+frames 13
+hold -5 2
+frames 11
+frames 7
+hold -3 10
+frames 5
+hold -3 10
+frames 2
+hold -4 9
+frames 6
+hold -3 9
+frames 17
+hold -1 3
+frames 10
+frames 6
+hold -5 2
+frames 9
+hold -1 3
+frames 2
+hold -3 10
+frames 3
+hold -3 8
+frames 3
+hold -3 11
+frames 12
+frames 15
+hold 48 2
+frames 13
+hold -5 2
+frames 7
+hold -3 9
+frames 12
+hold -4 9
+frames 11
+hold -4 14
+frames 18
+frames 14
+hold -1 3
+frames 13
+frames 12
+hold -3 2
+frames 13
+hold -3 11
+frames 12
+hold 48 2
+frames 10
+frames 13
+frames 13
+hold -5 2
+frames 11
+dt 83
+tap 728 411
+frames 15
+tap 400 221
+frames 42
+tap 745 55
+frames 48
+hold -7 1
+frames 13
+tap 400 416
+frames 35
+dt 40
+hold -4 7
+frames 14
+hold -3 11
+frames 5
+frames 12
+frames 5
+hold -3 10
+frames 10
+hold -5 2
+frames 18
+frames 7
+hold -4 7
+frames 14
+hold 48 2
+frames 2
+frames 17
+frames 3
+hold -4 11
+frames 18
+hold -3 7
+frames 9
+hold -3 6
+frames 10
+hold -1 3
+frames 2
+hold -4 11
+frames 16
+hold 48 2
+frames 11
+hold -3 6
+frames 1
+hold -4 13
+frames 15
+hold -3 10
+frames 9
+hold -5 2
+frames 9
+hold -4 13
+frames 13
+hold -5 2
+frames 11
+hold 48 2
+frames 10
+hold 48 2
+frames 10
+frames 17
+hold -3 3
+frames 17
+frames 2
+frames 16
+hold -4 3
+frames 2
+hold 42 12
+frames 2
+frames 7
+hold -3 12
+frames 17
+frames 1
+hold -4 13
+frames 18
+hold 48 2
+frames 13
+frames 12
+hold -4 4
+frames 4
+hold -3 7
+frames 15
+frames 3
+hold -3 10
+frames 10
+hold -4 7
+frames 15
+hold -3 10
+frames 1
+hold -1 3
+frames 5
+frames 14
+hold -3 9
+frames 17
+hold -1 3
+frames 12
+hold 48 2
+frames 16
+hold -4 13
+frames 13
+frames 6
+hold -3 9
+frames 17
+hold 48 2
+frames 13
+hold -4 7
+frames 6
+hold -3 6
+frames 1
+hold -1 3
+frames 18
+hold 48 2
+frames 17
+frames 14
+frames 15
+frames 12
+frames 3
+frames 9
+hold -1 3
+frames 8
+hold -1 3
+frames 7
+hold -4 11
+frames 9
+frames 10
+hold -5 2
+frames 3
+dt 83
+tap 728 411
+frames 60
+tap 400 282
+frames 37
+tap 400 240
+frames 39
+tap 173 120
+frames 58
+tap 373 138
+frames 22
+tap 228 242
+frames 52
+tap 572 235
+frames 47
+tap 400 240
+frames 14
+tap 400 240
+frames 55
+tap 400 240
+frames 35
+tap 400 240
+frames 31
+hold -5 1
+frames 57
+tap 745 55
+frames 40
+tap 400 133
+frames 29
+dt 40
+frames 5
+hold -5 2
+frames 10
+hold 48 2
+frames 15
+hold -5 2
+frames 11
+hold -1 3
+frames 2
+hold -3 15
+frames 11
+hold -5 2
+frames 15
+hold -1 3
+frames 4
+hold -4 13
+frames 13
+hold -5 2
+frames 11
+hold -3 6
+frames 5
+frames 18
+hold -5 2
+frames 14
+frames 6
+hold -4 6
+frames 7
+hold -5 2
+frames 11
+hold -5 2
+frames 4
+hold -1 3
+frames 16
+frames 1
+hold -5 2
+frames 13
+hold -4 11
+frames 17
+hold -3 8
+frames 5
+hold -5 2
+frames 13
+frames 7
+frames 5
+hold 48 2
+frames 15
+hold -1 3
+frames 1
+hold 48 2
+frames 18
+hold -3 5
+frames 13
+hold -4 10
+frames 4
+hold -3 12
+frames 5
+hold -3 12
+frames 5
+hold -1 3
+frames 1
+frames 8
+hold -3 3
+frames 12
+frames 14
+hold -3 13
+frames 15
+hold 42 5
+frames 5
+dt 83
+tap 400 240
+frames 34
+tap 400 240
+frames 41
+hold -5 1
+frames 25
+hold -5 1
+frames 19
+tap 400 240
+frames 13
+tap 173 181
+frames 14
+tap 400 240
+frames 24
+tap 617 158
+frames 25
+tap 97 242
+frames 33
+tap 97 242
+frames 33
+tap 50 395
+frames 16
+tap 400 220
+frames 33
+tap 400 240
+frames 17
+hold -5 1
+frames 14
+hold -5 1
+frames 20
+hold -5 1
+frames 25
+tap 400 240
+frames 43
+tap 745 55
+frames 51
+hold -7 1
+frames 29
+dt 40
+hold -3 4
+frames 9
+hold -3 15
+frames 17
+hold 42 4
+frames 10
+hold -1 3
+frames 17
+hold -5 2
+frames 4
+frames 15
+hold -5 2
+frames 6
+hold -3 10
+frames 10
+hold -5 2
+frames 8
+hold -4 8
+frames 13
+hold -4 6
+frames 14
+frames 1
+hold -4 7
+frames 8
+hold -4 7
+frames 9
+frames 10
+hold -3 15
+frames 12
+hold -1 3
+frames 11
+hold 48 2
+frames 2
+hold -4 7
+frames 16
+hold -1 3
+frames 1
+frames 11
+hold -4 13
+frames 2
+hold -5 2
+frames 4
+hold -4 8
+frames 5
+hold 48 2
+frames 5
+hold -4 6
+frames 6
+hold -1 3
+frames 8
+hold -5 2
+frames 1
+frames 14
+hold -4 11
+frames 9
+hold 48 2
+frames 9
+hold -5 2
+frames 14
+frames 10
+frames 5
+frames 10
+hold 48 2
+frames 2
+hold -3 6
+frames 7
+hold -1 3
+frames 14
+hold 48 2
+frames 3
+hold -4 9
+frames 3
+hold -3 12
+frames 6
+hold -3 2
+frames 11
+hold -5 2
+frames 7
+hold -4 3
+frames 6
+hold -3 11
+frames 13
+hold -3 8
+frames 14
+hold -1 3
+frames 16
+hold -3 7
+frames 18
+hold -5 2
+frames 7
+frames 3
+hold 48 2
+frames 11
+hold -5 2
+frames 8
+hold 48 2
+frames 18
+frames 18
+frames 12
+hold -3 8
+frames 9
+frames 6
+hold -1 3
+frames 9
+frames 14
+hold -1 3
+frames 11
+frames 11
+hold -3 10
+frames 17
+frames 1
+frames 11
+hold -4 6
+frames 18
+hold -5 2
+frames 7
+frames 8
+hold -1 3
+frames 3
+frames 8
+hold 48 2
+frames 3
+frames 17
+hold -4 14
+frames 11
+hold 48 2
+frames 4
+hold 42 9
+frames 1
+hold -3 13
+frames 16
+hold 48 2
+frames 16
+hold 42 14
+frames 15
+hold -5 2
+frames 10
+hold -3 2
+frames 18
+hold -5 2
+frames 8
+frames 8
+hold -3 15
+frames 7
+hold 48 2
+frames 16
+hold -3 6
+frames 3
+hold -3 10
+frames 9
+hold -4 3
+frames 11
+hold -3 3
+frames 18
+hold -1 3
+frames 10
+hold -1 3
+frames 11
+hold -5 2
+frames 11
+hold -5 2
+frames 11
+hold -5 2
+frames 18
+hold -3 4
+frames 10
+hold -3 4
+frames 1
+hold 48 2
+frames 14
+hold -1 3
+frames 6
+hold -5 2
+frames 15
+hold -4 10
+frames 6
+frames 12
+hold -4 6
+frames 16
+hold 48 2
+frames 7
+hold -4 12
+frames 9
+hold 42 6
+frames 4
+hold -4 3
+frames 18
+hold -3 11
+frames 18
+hold -4 8
+frames 17
+hold 48 2
+frames 11
+frames 17
+hold -4 15
+frames 16
+frames 8
+frames 18
+hold -3 13
+frames 4
+hold -3 5
+frames 1
+frames 9
+hold -4 15
+frames 5
+hold -4 13
+frames 3
+hold -3 9
+frames 11
+frames 2
+hold -4 15
+frames 7
+hold 48 2
+frames 10
+frames 18
+hold -4 3
+frames 4
+frames 10
+hold -3 6
+frames 8
+dt 83
+tap 728 411
+frames 41
+tap 728 411
+frames 26

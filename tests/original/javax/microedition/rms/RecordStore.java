@@ -1,0 +1,5 @@
+package javax.microedition.rms;public class RecordStore{static java.util.HashMap<String,RecordStore> all=new java.util.HashMap<>();java.util.ArrayList<byte[]> r=new java.util.ArrayList<>();
+public static RecordStore openRecordStore(String n,boolean c)throws RecordStoreException{RecordStore s=all.get(n);if(s==null){if(!c)throw new RecordStoreNotFoundException();all.put(n,s=new RecordStore());}return s;}
+public static RecordStore openRecordStore(String n,String a,String b)throws RecordStoreException{return openRecordStore(n,false);}
+public int addRecord(byte[] b,int o,int l)throws RecordStoreException{r.add(java.util.Arrays.copyOfRange(b,o,o+l));return r.size();} public void setRecord(int i,byte[] b,int o,int l)throws RecordStoreException{r.set(i-1,java.util.Arrays.copyOfRange(b,o,o+l));}
+public int getNumRecords()throws RecordStoreException{return r.size();} public int getRecordSize(int i)throws RecordStoreException{return r.get(i-1).length;} public byte[] getRecord(int i)throws RecordStoreException{return r.get(i-1).clone();} public void closeRecordStore()throws RecordStoreException{} }

@@ -1,0 +1,1 @@
+package javax.microedition.media;public interface Player{void close();void deallocate();Control getControl(String s);int getState();void prefetch()throws Exception;void realize()throws Exception;void setLoopCount(int n);long setMediaTime(long t)throws Exception;void start()throws Exception;void stop()throws Exception;}

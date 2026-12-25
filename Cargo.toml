@@ -1,0 +1,25 @@
+[workspace]
+members = ["desktop", "android"]
+
+[package]
+name = "ssasr-j2me"
+version = "1.0.0"
+edition = "2021"
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+miniz_oxide = "0.8"
+
+# The game relies on Java's wrapping int arithmetic, which is what Rust does with overflow checks off.
+[profile.dev]
+overflow-checks = false
+opt-level = 1
+
+[profile.release]
+overflow-checks = false
+opt-level = 3
+lto = true
+codegen-units = 1
+strip = true

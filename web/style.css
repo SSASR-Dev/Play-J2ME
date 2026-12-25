@@ -1,0 +1,11 @@
+:root { color-scheme: dark; }
+/* The game fills the window, except for notches and rounded corners. main.js sets the size of the canvas. */
+body {
+  position: fixed; inset: 0; margin: 0; display: grid; place-items: center; overflow: hidden; background: #000; color: #fff;
+  padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
+  touch-action: none; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none;
+}
+#screen, #message { grid-area: 1 / 1; min-inline-size: 0; min-block-size: 0; }
+#screen { display: block; touch-action: none; }
+#message { margin: 1rem; max-inline-size: 40rem; font: 1rem/1.5 system-ui, sans-serif; overflow-wrap: break-word; text-wrap: pretty; user-select: text; -webkit-user-select: text; }
+#message:empty { display: none; }

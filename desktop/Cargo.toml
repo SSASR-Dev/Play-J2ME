@@ -1,0 +1,12 @@
+[package]
+name = "ssasr-j2me-desktop"
+version = "1.0.0"
+edition = "2021"
+description = "Play the J2ME port of SSASR, now better then ever on your computer"
+
+[dependencies]
+ssasr-j2me = { path = ".." }
+winit = "0.30"
+softbuffer = "0.4"
+cpal = "0.16"
+gilrs = "0.11"

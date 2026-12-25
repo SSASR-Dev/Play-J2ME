@@ -1,0 +1,4 @@
+package javax.microedition.media;public class Manager{public static int created,started;
+public static Player createPlayer(String u)throws Exception{return createPlayer(null,u);}
+public static Player createPlayer(java.io.InputStream i,String t)throws Exception{created++;return new P();}
+static class P implements Player,javax.microedition.media.control.VolumeControl{int s=100;public void close(){s=0;}public void deallocate(){}public Control getControl(String x){return this;}public int getState(){return s;}public void prefetch(){s=300;}public void realize(){s=200;}public void setLoopCount(int n){}public long setMediaTime(long t){return t;}public void start(){s=400;started++;}public void stop(){s=300;}public int setLevel(int l){return l;}}}

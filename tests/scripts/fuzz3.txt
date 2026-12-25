@@ -1,0 +1,440 @@
+frames 170
+key -5
+frames 96
+key -5
+frames 40
+key -3
+frames 5
+key -4
+frames 25
+tap 67 310
+frames 2
+hold -1 340
+frames 12
+tap 196 367
+frames 25
+tap 562 243
+frames 25
+tap 154 118
+frames 5
+hold 56 27
+frames 2
+tap 65 81
+frames 40
+dt 120
+key -5
+frames 12
+press 736 471 
+frames 13
+release 736 471
+frames 25
+key -6
+frames 40
+key -5
+frames 12
+key -5
+frames 25
+key -4
+frames 25
+hold 53 29
+frames 40
+hold 48 25
+frames 40
+tap 598 118
+frames 12
+tap 29 438
+frames 12
+hold -1 443
+frames 5
+tap 334 277
+frames 40
+tap 730 335
+frames 5
+tap 587 136
+frames 12
+key -2
+frames 25
+key -6
+frames 2
+key -5
+frames 2
+key -6
+frames 25
+hold -1 41
+frames 40
+hold 52 48
+frames 40
+key 53
+frames 40
+key -5
+frames 12
+dt 20
+key -4
+frames 40
+dt 40
+key -2
+frames 12
+tap 159 353
+frames 2
+hold -1 273
+frames 12
+key -5
+frames 25
+key -7
+frames 40
+key -7
+frames 40
+tap 105 317
+frames 40
+key -4
+frames 5
+hold -1 323
+frames 12
+tap 561 173
+frames 2
+hold 48 23
+frames 2
+key -4
+frames 5
+key -4
+frames 12
+press 695 469 
+frames 12
+release 695 469
+frames 12
+tap 22 301
+frames 2
+hold -1 110
+frames 12
+key -2
+frames 12
+tap 327 90
+frames 12
+key -6
+frames 12
+hold 53 22
+frames 25
+key -7
+frames 2
+hold -1 450
+frames 5
+key -5
+frames 12
+key -5
+frames 25
+tap 99 52
+frames 40
+key -1
+frames 5
+key -7
+frames 5
+key -6
+frames 5
+hold 54 20
+frames 5
+hold -1 36
+frames 5
+key -7
+frames 40
+key 53
+frames 12
+hold -1 54
+frames 40
+key -5
+frames 25
+key -6
+frames 12
+press 649 213 
+frames 10
+drag 419 18 
+frames 14
+release 419 18
+frames 5
+key -2
+frames 40
+hold -1 322
+frames 40
+hold -1 467
+frames 5
+dt 83
+key -7
+frames 40
+hold -1 378
+frames 12
+hold -1 57
+frames 40
+hold -1 161
+frames 5
+dt 120
+key -6
+frames 40
+hold -1 320
+frames 40
+dt 83
+key -6
+frames 2
+key 53
+frames 5
+tap 537 274
+frames 25
+key -4
+frames 2
+key 53
+frames 40
+press 62 180 
+frames 8
+drag 547 454 
+frames 4
+release 547 454
+frames 5
+key 53
+frames 5
+hold -1 34
+frames 40
+hold -1 51
+frames 12
+key -4
+frames 40
+tap 52 242
+frames 12
+hold -1 57
+frames 2
+hold -1 10
+frames 2
+key -5
+frames 2
+tap 501 161
+frames 5
+key -1
+frames 25
+tap 600 155
+frames 12
+key -1
+frames 25
+key -3
+frames 2
+tap 389 407
+frames 2
+tap 43 191
+frames 25
+tap 554 194
+frames 2
+tap 441 27
+frames 12
+tap 778 359
+frames 12
+key -6
+frames 25
+press 250 111 
+frames 18
+drag 604 36 
+frames 14
+release 604 36
+frames 5
+key -5
+frames 12
+key -3
+frames 12
+key -6
+frames 2
+hold -1 474
+frames 40
+hold -1 49
+frames 12
+tap 105 415
+frames 40
+tap 484 73
+frames 5
+hold -1 36
+frames 2
+tap 675 450
+frames 25
+key -5
+frames 12
+hold -1 4
+frames 2
+tap 713 145
+frames 40
+key -5
+frames 2
+hold -1 388
+frames 40
+tap 244 54
+frames 40
+tap 566 31
+frames 40
+key -4
+frames 5
+hold -4 14
+frames 5
+press 716 385 
+frames 13
+drag 613 203 
+frames 12
+release 613 203
+frames 40
+key -5
+frames 25
+tap 422 431
+frames 5
+key -4
+frames 40
+tap 529 351
+frames 25
+key -2
+frames 5
+key -2
+frames 25
+hold -1 364
+frames 25
+tap 190 69
+frames 12
+hold -3 40
+frames 40
+key -5
+frames 40
+hold -1 251
+frames 25
+tap 598 299
+frames 12
+hold 53 4
+frames 12
+press 391 102 
+frames 6
+release 391 102
+frames 5
+key -6
+frames 5
+key -6
+frames 25
+tap 210 239
+frames 40
+hold 56 4
+frames 25
+hold -1 137
+frames 25
+hold -1 32
+frames 5
+hold -1 16
+frames 12
+key -5
+frames 12
+key -4
+frames 2
+hold 53 13
+frames 2
+key -2
+frames 2
+tap 87 60
+frames 2
+key 53
+frames 2
+key -4
+frames 12
+dt 40
+key -1
+frames 25
+key -5
+frames 5
+tap 760 250
+frames 25
+key -1
+frames 2
+hold -1 45
+frames 25
+key -3
+frames 12
+key -6
+frames 12
+tap 377 387
+frames 25
+key -4
+frames 12
+key -1
+frames 40
+tap 116 341
+frames 25
+tap 60 367
+frames 12
+tap 579 380
+frames 5
+tap 747 323
+frames 5
+key -4
+frames 25
+key -3
+frames 5
+hold -1 430
+frames 40
+key 53
+frames 5
+press 319 400 
+frames 6
+release 319 400
+frames 2
+tap 772 283
+frames 40
+tap 401 183
+frames 2
+key -2
+frames 2
+hold -1 33
+frames 40
+key -6
+frames 40
+key -1
+frames 25
+key -6
+frames 2
+key -7
+frames 2
+key -4
+frames 2
+tap 577 398
+frames 2
+key -5
+frames 40
+key -6
+frames 25
+hold -3 40
+frames 40
+key -2
+frames 5
+tap 174 291
+frames 5
+key 53
+frames 12
+hold -1 56
+frames 25
+hold 52 23
+frames 40
+hold -1 258
+frames 25
+hold -1 451
+frames 12
+hold 54 4
+frames 40
+key -4
+frames 2
+key -6
+frames 5
+press 536 320 
+frames 15
+drag 542 108 
+frames 2
+release 542 108
+frames 40
+hold -1 327
+frames 2
+tap 673 456
+frames 5
+key -6
+frames 2
+tap 51 13
+frames 12
+tap 518 39
+frames 25
+tap 347 165
+frames 12
+hold -3 8
+frames 40

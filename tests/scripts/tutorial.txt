@@ -1,0 +1,22 @@
+# Boot, menus, tutorial race
+frames 170
+key -5
+frames 96
+shot title
+key -5
+frames 40
+tap 232 182
+frames 40
+shot menu
+tap 400 341
+frames 240
+shot loaded
+key 53
+frames 96
+key 53
+frames 60
+hold -1 60
+hold -1 150
+shot race
+hold -1 1200
+shot end

@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<title>Sonic &amp; SEGA All-Stars Racing</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-64.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="preload" href="game.data" as="fetch" crossorigin>
+<link rel="preload" href="ssasr.wasm" as="fetch" crossorigin>
+<link rel="modulepreload" href="core.js">
+<link rel="modulepreload" href="input.js">
+<link rel="modulepreload" href="audio.js">
+<link rel="modulepreload" href="music.js">
+<link rel="modulepreload" href="storage.js">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<canvas id="screen" aria-label="Sonic &amp; SEGA All-Stars Racing"></canvas>
+<p id="message" role="alert"></p>
+</body>
+</html>
